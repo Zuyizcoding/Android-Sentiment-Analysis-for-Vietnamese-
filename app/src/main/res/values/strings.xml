@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sentiment Analysis</string>
+    <string name="app_title">Phân Tích Cảm Xúc</string>
+    <string name="app_subtitle">PhoBERT · Tiếng Việt</string>
+    <string name="input_label">VĂN BẢN TIẾNG VIỆT</string>
+    <string name="input_hint">Nhập câu tiếng Việt cần phân tích…</string>
+    <string name="btn_analyze">Phân tích</string>
+    <string name="btn_analyzing">Đang phân tích…</string>
+    <string name="btn_clear">Xóa</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background colors -->
+    <color name="background_default">#1A1A2E</color>
+    <color name="card_surface">#16213E</color>
+    <color name="primary_blue">#4F9CF9</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9BA3C0</color>
+
+    <!-- Sentiment: Positive (green) -->
+    <color name="pos_background">#1B4332</color>
+    <color name="pos_card">#2D6A4F</color>
+
+    <!-- Sentiment: Negative (red/crimson) -->
+    <color name="neg_background">#7B1C1C</color>
+    <color name="neg_card">#C62828</color>
+
+    <!-- Sentiment: Neutral (dark blue-gray) -->
+    <color name="neu_background">#1C313A</color>
+    <color name="neu_card">#37474F</color>
+</resources>
